@@ -1,0 +1,22 @@
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\SHAR Report.exe.config
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\SHAR Report.exe
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\SHAR Report.pdb
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\Microsoft.ReportViewer.WinForms.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\Microsoft.SqlServer.Types.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\de\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\es\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\fr\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\it\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\ja\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\ko\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\pt\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\ru\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Release\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Release\WindowsFormsApplication1.Form1.resources
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Release\WindowsFormsApplication1.Properties.Resources.resources
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Release\SHARRadioGraphy  Report.csproj.GenerateResource.Cache
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Release\RdlCompile.cache
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Release\RdlCompile.compiled
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Release\SHAR Report.exe
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Release\SHAR Report.pdb

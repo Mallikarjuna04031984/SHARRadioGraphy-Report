@@ -1,0 +1,45 @@
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\WindowsFormsApplication1.exe.config
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\WindowsFormsApplication1.exe
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\WindowsFormsApplication1.pdb
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\de\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\es\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\it\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\bin\x64\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\WindowsFormsApplication1.Form1.resources
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\SHARRadioGraphy  Report.csproj.GenerateResource.Cache
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\RdlCompile.cache
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\RdlCompile.compiled
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\WindowsFormsApplication1.exe
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\WindowsFormsApplication1.pdb
+C:\Users\vj\Documents\Visual Studio 2015\Projects\WindowsFormsApplication1\WindowsFormsApplication1\obj\x64\Debug\SHARRadioGraphy  Report.csprojResolveAssemblyReference.cache
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\SHAR Report.exe.config
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\SHAR Report.exe
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\SHAR Report.pdb
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\Microsoft.SqlServer.Types.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\de\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\es\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\fr\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\it\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\ja\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\ko\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\pt\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\ru\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\zh-Hans\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\bin\x64\Debug\zh-Hant\Microsoft.SqlServer.Types.resources.dll
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Debug\WindowsFormsApplication1.Form1.resources
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Debug\WindowsFormsApplication1.Properties.Resources.resources
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Debug\SHARRadioGraphy  Report.csproj.GenerateResource.Cache
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Debug\RdlCompile.cache
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Debug\RdlCompile.compiled
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Debug\SHAR Report.exe
+D:\SHARRadioGraphy Report\SHARRadioGraphy  Report\obj\x64\Debug\SHAR Report.pdb
